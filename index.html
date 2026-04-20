@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript 基础练习</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    pre { background: #f5f5f5; padding: 10px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <h1>JavaScript 基础知识练习</h1>
+  <p>打开浏览器控制台（F12）查看运行结果</p >
+
+  <script>
+    // ========== 1. 变量定义 ==========
+    let name = "小明";
+    var age = 20;
+    const PI = 3.14159;
+
+    console.log("姓名：", name);
+    console.log("年龄：", age);
+    console.log("圆周率：", PI);
+
+    // ========== 2. 变量类型 ==========
+    let str = "字符串";
+    let num = 123;
+    let bool = true;
+    let arr = [1, 2, 3];
+    let obj = { id: 1, title: "JS练习" };
+    let und = undefined;
+    let nul = null;
+
+    console.log(typeof str);
+    console.log(typeof num);
+    console.log(typeof bool);
+    console.log(typeof arr);
+    console.log(typeof obj);
+
+    // ========== 3. 表达式 ==========
+    let a = 10;
+    let b = 3;
+    let sum = a + b;
+    let sub = a - b;
+    let mul = a * b;
+    let div = a / b;
+    let mod = a % b;
+
+    console.log("和：", sum);
+    console.log("差：", sub);
+    console.log("积：", mul);
+    console.log("商：", div);
+    console.log("余数：", mod);
+
+    // ========== 4. 流程控制 ==========
+    // if 判断
+    let score = 85;
+    if (score >= 60) {
+      console.log("成绩合格");
+    } else {
+      console.log("成绩不合格");
+    }
+
+    // for 循环
+    console.log("1~5 循环：");
+    for (let i = 1; i <= 5; i++) {
+      console.log(i);
+    }
+
+    // while 循环
+    let count = 0;
+    while (count < 3) {
+      console.log("while 执行：", count);
+      count++;
+    }
+
+    // ========== 5. 函数 ==========
+    // 普通函数
+    function add(x, y) {
+      return x + y;
+    }
+
+    let result = add(10, 20);
+    console.log("函数相加结果：", result);
+
+    // 箭头函数
+    const multiply = (x, y) => x * y;
+    console.log("箭头函数相乘：", multiply(3, 4));
+
+    console.log("===== JS 基础练习全部执行完毕 =====");
+  </script>
+</body>
+</html>
